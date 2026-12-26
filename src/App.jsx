@@ -1,4 +1,4 @@
-import Store from './store/Store.jsx'
+import Store from './Store.jsx'
 
 function App() {
   return <Store />

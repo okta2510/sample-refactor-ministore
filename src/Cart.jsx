@@ -5,7 +5,7 @@ import {
   updateQuantity,
   clearCart,
   getCartTotal,
-} from '../store/cartFunction.js'
+} from './cartFunction.js'
 
 function Cart({ items, onUpdateQuantity, onRemove, onClear }) {
   if (items.length === 0) {
